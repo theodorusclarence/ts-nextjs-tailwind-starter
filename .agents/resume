@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Runs when an orb wakes. Nothing to reconnect for this static Next.js starter.
+set -euo pipefail
