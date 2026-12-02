@@ -1,6 +1,6 @@
 'use client';
 
-import clsx from 'clsx';
+import { clsx } from 'cn';
 import {
   ArrowRight,
   CreditCard,
