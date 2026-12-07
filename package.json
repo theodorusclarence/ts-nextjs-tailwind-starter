@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "cn": "^0.5.2",
-    "lucide-react": "^1.87.0",
+    "lucide-react": "^1.88.0",
     "next": "^16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -48,7 +48,7 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "next-router-mock": "^1.0.5",
     "next-sitemap": "^4.2.3",
     "postcss": "^8.5.34",
