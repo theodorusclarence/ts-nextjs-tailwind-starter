@@ -74,6 +74,10 @@ You can also check all of the **details and demos** on my blog post:
 
    [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/git/external?repository-url=https%3A%2F%2Fgithub.com%2Ftheodorusclarence%2Fts-nextjs-tailwind-starter)
 
+5. Deploy to ZopDay
+
+   [![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?repo=https://github.com/theodorusclarence/ts-nextjs-tailwind-starter&name=ts-nextjs-tailwind-starter&port=3000&utm_source=github&utm_medium=one_click&utm_content=ts-nextjs-tailwind-starter)
+
 ### 2. Install dependencies
 
 It is encouraged to use **pnpm** so the husky hooks can work properly.
