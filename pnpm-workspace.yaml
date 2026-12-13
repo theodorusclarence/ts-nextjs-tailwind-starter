@@ -4,6 +4,8 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 overrides:
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  css-what@>=3.0.0 <8.1.0: ^8.1.0
   glob@<=14.0.5: ^14.0.6
   glob@>=13.0.5 <=14.0.5: ^14.0.6
   glob@>=9.0.0 <13.0.7: ^13.0.7
