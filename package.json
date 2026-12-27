@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "cn": "^0.5.2",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -39,7 +39,7 @@
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
     "eslint-config-prettier": "^10.2.0",
@@ -48,7 +48,7 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "next-router-mock": "^1.0.5",
     "next-sitemap": "^4.2.3",
     "postcss": "^8.5.35",
@@ -56,7 +56,7 @@
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "lint-staged": {
     "**/*.{js,jsx,ts,tsx}": [
@@ -67,7 +67,7 @@
       "prettier -w"
     ]
   },
-  "packageManager": "pnpm@12.0.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=22.22.1"
   }
